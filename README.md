@@ -355,8 +355,8 @@ There is no automated test script in either package at present.
 - Comments and RSS are not implemented.
 - Automated tests are not currently configured.
 
-## Author and license
+## Author
 
-**Dean Bautista** · [GitHub](https://github.com/DeanBautista)
+**Dean Paolo Bautista** · [GitHub](https://github.com/DeanBautista)
 
-Released under the ISC license, as declared in `server/package.json`.
+© 2026 Dean Paolo Bautista. All rights reserved.
